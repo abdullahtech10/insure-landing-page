@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Gray-950: hsl(270, 9%, 17%);
+    --Gray-700: hsl(273, 4%, 51%);
+    --Gray-50: hsl(0, 0%, 98%);
+    --Blue-950: hsl(256, 26%, 20%);
+    --Blue-500: hsl(216, 30%, 68%);
+}
+
+
+body {
+    background-image: url('/images/bg-pattern-footer-desktop.svg');
+    background-color: var(--Gray-50);
+    background-repeat: no-repeat;
+    background-position: bottom left;
+     font-family: "DM Serif Display", serif;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 6rem;
+}
+
+h1,h2,h3{
+      font-family: "Karla", sans-serif;
+      font-weight: 700;
+}
+
+p{
+    font-weight: 400px;
+}
+
+.icon-menu {
+    display: none;
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 16px;
+    margin-right: 10px;
+    color: var(--Gray-700);
+    text-transform: uppercase;
+}
+
+.links a:hover {
+    color: var(--Gray-950);
+}
+
+button {
+    padding: 8px;
+    border: 3px solid hsl(273, 4%, 51%);
+    background: transparent;
+    text-transform: uppercase;
+    color: var(--Gray-700);
+    font-size: 16px;
+    cursor: pointer;
+      font-family: "Karla", sans-serif;
+      font-weight: 400;
+}
+
+nav button:hover {
+    background: var(--Gray-950);
+    color: var(--Gray-50);
+    border: none;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 1.5rem 6rem;
+    background-color: var(--Blue-950);
+    color: var(--Gray-50);
+    padding-top: 5rem;
+    gap: 2rem;
+    position: relative;
+
+}
+
+.line {
+    width: 200px;
+    height: 2px;
+    background: var(--Gray-50);
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    line-height: 0.9;
+
+}
+
+.hero p {
+    margin: 32px 0;
+    line-height: 2;
+    word-spacing: 3px;
+}
+
+.hero button {
+    border: 2px solid hsl(0, 0%, 98%);
+    color: var(--Gray-50);
+}
+
+.hero button:hover,
+.find button:hover {
+    background: var(--Gray-50);
+    color: var(--Gray-950);
+    border: none;
+}
+
+.hero-section .desktop {
+    margin-bottom: -160px;
+}
+
+.hero-mobile {
+    display: none;
+}
+
+p {
+    font-size: 1rem
+}
+
+.top-right {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 2;
+}
+
+.bottom-left {
+    position: absolute;
+    bottom: -10%;
+    left: -80px;
+    z-index: 2;
+}
+
+
+.diff-con {
+    margin-top: 16rem;
+    padding: 1.5rem 6rem;
+
+}
+
+.diff-con h2 {
+    font-size: 3rem;
+    color: var(--Gray-950);
+}
+
+.line2 {
+    background: var(--Gray-700);
+    width: 100px;
+    height: 3px;
+
+}
+
+.diff {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.diff div {
+    width: 300px;
+}
+
+.diff img {
+    width: 60px;
+}
+
+.diff h3 {
+    margin: 1rem 0;
+}
+
+.find-con {
+    padding: 1.5rem 6rem;
+}
+
+.find {
+    background-image: url('/images/bg-pattern-how-we-work-desktop.svg');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-color: var(--Blue-950);
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--Gray-50);
+    border-radius: 5px;
+    flex-wrap: wrap;
+
+}
+
+.find h2 {
+    font-size: 3rem;
+    width: 410px;
+}
+
+.find button {
+    border: 2px solid hsl(0, 0%, 98%);
+    color: var(--Gray-50);
+}
+
+.insure-con {
+
+    padding: 1.5rem 6rem;
+}
+
+.insure {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5rem;
+    border-bottom: 2px solid hsl(273, 4%, 51%);
+    padding-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.insure .icon img:hover {
+    cursor: pointer;
+    background: var(--Gray-950);
+    border-radius: 10px;
+}
+
+.fa {
+    margin-right: 10px;
+}
+
+footer {
+    padding: 1.5rem 6rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 13rem;
+    text-transform: uppercase;
+    flex-wrap: wrap;
+
+}
+
+footer p {
+    margin-bottom: 10px;
+    color: var(--Gray-950);
+}
+
+footer p:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.para {
+    color: var(--Gray-700);
+    margin-bottom: 1.5rem;
+}
+
+.attribution {
+    font-size: 15px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width:768px) {
+    nav {
+        padding: 1rem;
+        /* position: sticky; */
+
+    }
+
+    .menu-open {
+        display: inline-block;
+    }
+
+    .menu-open.active {
+        display: none;
+    }
+
+    .menu-close {
+        display: none;
+    }
+
+    .menu-close.active {
+        display: block;
+    }
+
+    .links {
+        position: fixed;
+        width: 100%;
+        top: 0;
+        right: -500px;
+        background-image: url('/images/bg-pattern-mobile-nav.svg');
+        background-repeat: no-repeat;
+        background-position: bottom ;
+        background-color: var(--Gray-950);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        transition: all 1s ease;
+        z-index: 100;
+        text-align: center;
+        padding: 90px 10px 0;
+        margin-top: 50px;
+    }
+
+    .links.active{
+        right: 0;
+    }
+
+
+    
+    .links a{
+        color: var(--Gray-50);
+        margin-bottom: 3rem;
+
+    }
+
+    nav button{
+        border: 2px solid hsl(0, 0%, 98%);
+        color: var(--Gray-50);
+    }
+    
+    nav .links a:hover{
+        color: var(--Gray-50);
+        text-decoration: underline;
+
+    }
+
+
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+        /* margin: 0 auto; */
+        padding: 0;
+
+    }
+
+    .top-right {
+        display: none;
+    }
+
+    .bottom-left {
+        display: none;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .hero-mobile {
+        display: block;
+        width: 100vw;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero {
+        padding: 20px 40px 3rem;
+        background-image: url('/images/bg-pattern-intro-left-mobile.svg'), url('/images/bg-pattern-intro-right-mobile.svg');
+        background-repeat: no-repeat, no-repeat;
+        background-position: top left, bottom right;
+    }
+
+    .hero p {
+        width: 100%;
+        margin: 1rem auto;
+    }
+
+    .diff-con {
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    .diff {
+        padding: 20px 40px;
+    }
+
+    .find-con {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .find {
+        background-image: url('/images/bg-pattern-intro-right-mobile.svg')
+    }
+
+    .find h2 {
+        font-size: 35px;
+    }
+
+    .find button {
+        margin: 2rem auto 0;
+    }
+
+    .insure-con {
+        padding: 10px;
+        text-align: center;
+        background-image: url('/images/bg-pattern-footer-mobile.svg');
+        background-repeat:no-repeat ;
+        background-position:left ;
+    }
+
+    .insure {
+        display: block;
+    }
+
+    .insure .logo-img {
+        margin: 0 auto 1rem;
+    }
+
+    .insure img {
+        margin: 0 auto;
+    }
+
+    footer {
+        display: block;
+        gap: 0;
+        text-align: center;
+    }
+
+    .para {
+        margin: 2rem 0 1rem;
+    }
+
+
+
+}
